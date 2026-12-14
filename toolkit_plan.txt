@@ -1,0 +1,23 @@
+PERSONAL MINI-TOOLKIT — PROJECT PLAN
+
+1. Chosen Tools & Descriptions
+- Tool 1: To-Do List Manager — Lets the user view tasks, add new tasks, and remove completed tasks from a dynamic list.
+- Tool 2: Number-Guessing Game — Picks a random number between 1 and 20 and loops until the user guesses it using high/low hints.
+- Tool 3: Quick Calculator — Accepts two numbers and an operator (+, -, *, /) and prints the result while safely preventing division by zero.
+
+2. Exact Menu Text
+====================================
+   PERSONAL MINI-TOOLKIT MENU
+====================================
+1. To-Do List Manager
+2. Number-Guessing Game
+3. Quick Calculator
+4. Quit
+------------------------------------
+Choose an option (1-4): 
+
+3. Concepts Used Per Tool
+- Main Menu: while loop, if / elif / else conditionals, f-strings
+- Tool 1 (To-Do List Manager): dynamic list (append, pop), while loop, if / elif / else conditionals, try / except, f-strings
+- Tool 2 (Number-Guessing Game): while loop, if / elif / else conditionals, random module, try / except, f-strings
+- Tool 3 (Quick Calculator): if / elif / else conditionals, try / except, f-strings
